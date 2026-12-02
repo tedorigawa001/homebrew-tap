@@ -1,25 +1,25 @@
 class Bushido < Formula
   desc "High-performance CLI proxy that minimizes LLM token consumption (fork of rtk)."
   homepage "https://github.com/tedorigawa001/TokenReductionTool-BDO"
-  version "0.51.5"
+  version "0.51.6"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/tedorigawa001/TokenReductionTool-BDO/releases/download/v0.51.5/bushido-aarch64-apple-darwin.tar.xz"
-      sha256 "fb8888b265e6954e1f6321e20817a13c90072f7b174793eaf561f6c0cbf35513"
+      url "https://github.com/tedorigawa001/TokenReductionTool-BDO/releases/download/v0.51.6/bushido-aarch64-apple-darwin.tar.xz"
+      sha256 "552879b293f72d42c9fe3110625ace680abe4a5314224c75858ba97ee0944fcb"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/tedorigawa001/TokenReductionTool-BDO/releases/download/v0.51.5/bushido-x86_64-apple-darwin.tar.xz"
-      sha256 "9b6e364941b47297de1bdc91019445e56f8f908089d2cc6afa2e47b79e4d153d"
+      url "https://github.com/tedorigawa001/TokenReductionTool-BDO/releases/download/v0.51.6/bushido-x86_64-apple-darwin.tar.xz"
+      sha256 "3f1fa2e37f96ef39be08ab4c9e7deff210915616c943782632b8385d9b9ade3c"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/tedorigawa001/TokenReductionTool-BDO/releases/download/v0.51.5/bushido-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "53d24ff8b4b237d03710000ccad2fc6e2be295343cd9a6a9cc6c658c28baf63a"
+      url "https://github.com/tedorigawa001/TokenReductionTool-BDO/releases/download/v0.51.6/bushido-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "be488add9c3330f35e3d717903760f240aab9a5c131587678e45759083661d7b"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/tedorigawa001/TokenReductionTool-BDO/releases/download/v0.51.5/bushido-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "ec13aef28158ac6d87b33039eafdeb209793375b8002b3a3b3d5b12a34ee30db"
+      url "https://github.com/tedorigawa001/TokenReductionTool-BDO/releases/download/v0.51.6/bushido-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "74dd8baa2958246169493e77a8312fb1d563445179bf9b8e431b95c0e33f5260"
     end
   end
   license "Apache-2.0"
