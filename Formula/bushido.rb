@@ -1,25 +1,25 @@
 class Bushido < Formula
   desc "High-performance CLI proxy that minimizes LLM token consumption (fork of rtk)."
   homepage "https://github.com/tedorigawa001/TokenReductionTool-BDO"
-  version "0.51.10"
+  version "0.51.11"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/tedorigawa001/TokenReductionTool-BDO/releases/download/v0.51.10/bushido-aarch64-apple-darwin.tar.xz"
-      sha256 "44a57420c4f8fcb13393ebafc6f3780f5e942cf097856a28d66b280a3031de0e"
+      url "https://github.com/tedorigawa001/TokenReductionTool-BDO/releases/download/v0.51.11/bushido-aarch64-apple-darwin.tar.xz"
+      sha256 "ad9d7c918ad86ee7f2d4f2ec7f93e633bf17ba8abec4818453cb08b8250fd3d7"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/tedorigawa001/TokenReductionTool-BDO/releases/download/v0.51.10/bushido-x86_64-apple-darwin.tar.xz"
-      sha256 "df41aee18cebcf5b069b5a903bb692abc2983975b505e0b62ee34c5d3fa75307"
+      url "https://github.com/tedorigawa001/TokenReductionTool-BDO/releases/download/v0.51.11/bushido-x86_64-apple-darwin.tar.xz"
+      sha256 "0c110c50b8623446cee39ca3d49ff2a77ab62c78f902086ab0253577b813c9e6"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/tedorigawa001/TokenReductionTool-BDO/releases/download/v0.51.10/bushido-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "3d1c77194d98cdb4abbe56fde2e446027f5947b162f37031798ffb0157fb80e1"
+      url "https://github.com/tedorigawa001/TokenReductionTool-BDO/releases/download/v0.51.11/bushido-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "0e2c5008dbbff2721606f6ca86e110f0e3fedd50620487eac3d3b30fef164dbc"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/tedorigawa001/TokenReductionTool-BDO/releases/download/v0.51.10/bushido-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "059889d458a6434aa53bc70bfd7446f197ff490b3d942b42bd3b2870204ec7d7"
+      url "https://github.com/tedorigawa001/TokenReductionTool-BDO/releases/download/v0.51.11/bushido-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "f66971b0ffee3dc6cafb1434b4e8d340fabb6702bac3ab41703f12bfc4a14fa3"
     end
   end
   license "Apache-2.0"
